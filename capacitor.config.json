@@ -1,0 +1,8 @@
+{
+  "appId": "com.qblex.hen",
+  "appName": "heň.",
+  "webDir": "dist",
+  "backgroundColor": "#111411",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}

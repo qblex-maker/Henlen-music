@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">heň.</string>
+    <string name="title_activity_main">heň.</string>
+    <string name="package_name">com.qblex.hen</string>
+    <string name="custom_url_scheme">com.qblex.hen</string>
+</resources>

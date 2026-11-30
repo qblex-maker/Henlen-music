@@ -1,0 +1,9 @@
+The Windows playback engine is mpv 0.41.0, an unmodified official Windows
+x86-64 MinGW build. The release archive SHA-256 is:
+a49811c0752c108b8260636f9c6f6fcb97406641c98b30f1e7b500dfb20177de
+
+Source and build information: https://github.com/mpv-player/mpv/tree/v0.41.0
+Release assets: https://github.com/mpv-player/mpv/releases/tag/v0.41.0
+mpv uses FFmpeg and other third-party libraries. Their source and license
+information are available from the upstream project and its build recipes.
+See Copyright, LICENSE.GPL and LICENSE.LGPL in this directory.
